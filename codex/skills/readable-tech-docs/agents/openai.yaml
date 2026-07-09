@@ -1,0 +1,4 @@
+interface:
+  display_name: "Readable Tech Docs"
+  short_description: "Write concise human-readable technical docs"
+  default_prompt: "Use $readable-tech-docs to write a concise internal technical explanation."

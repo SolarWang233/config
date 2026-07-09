@@ -1,0 +1,4 @@
+websocat v1.14.1:
+    websocat
+zoxide v0.9.9:
+    zoxide

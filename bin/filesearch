@@ -1,0 +1,32 @@
+#!/bin/bash
+# filesearch — global file search using fd + rofi (reactive, no preload)
+# Each keystroke triggers an fd search against home directory
+
+BASE="${HOME}"
+
+if [ -z "$ROFI_RETV" ]; then
+    # First launch: show rofi with script mode
+    exec rofi -show "filesearch" -modi "filesearch:$0" -theme-str 'window {width: 700px;}'
+fi
+
+case "$ROFI_RETV" in
+    0)
+        # Initial call — show prompt
+        echo -en "\0prompt\x1fSearch files"
+        echo -en "\0message\x1fType to search globally..."
+        ;;
+    2)
+        # User typed something — search with fd
+        read -r query
+        if [ -z "$query" ]; then
+            exit 0
+        fi
+        # Search home dir, timeout after 3s, show first 100 results
+        fd --hidden -t f -i "$query" "$BASE" --max-results 100 2>/dev/null
+        ;;
+    1)
+        # User selected an item
+        read -r selection
+        xdg-open "$selection" 2>/dev/null &
+        ;;
+esac

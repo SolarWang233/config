@@ -1,0 +1,4 @@
+interface:
+  display_name: "MCU Project Scripts"
+  short_description: "Generate MCU build, flash, and Ozone files"
+  default_prompt: "Use $mcu-project-scripts to add build.sh, flash.sh, and an Ozone jdebug project to this MCU CMake firmware project."

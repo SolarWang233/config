@@ -1,0 +1,1209 @@
+<DataBase>
+  <!--                 -->
+  <!--   MindMotion    -->
+  <!--                 -->
+  <!--                 -->
+  <!-- MM32 old Series -->
+  <!--                 -->
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L362NT" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32L3/MM32L36x_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L362PT" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32L3/MM32L36x_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L362PF" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32L3/MM32L36x_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L362PS" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32L3/MM32L36x_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L373NT" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32L3/MM32L37x_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L373PT" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32L3/MM32L37x_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L373PF" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32L3/MM32L37x_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L373PS" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32L3/MM32L37x_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L38xx" WorkRAMAddr="0x20000000" WorkRAMSize="0x00010000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32L3/MM32L38x_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L39xx" WorkRAMAddr="0x20000000" WorkRAMSize="0x00020000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00080000" Loader="Devices/MindMotion/MM32L3/MM32L39x_512.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device> 
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN3270E7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00018000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32SPIN3270/MM32SPIN3270_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN3270E8P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00018000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32SPIN3270/MM32SPIN3270_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN3270E9P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00018000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32SPIN3270/MM32SPIN3270_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN3270G7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00020000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00080000" Loader="Devices/MindMotion/MM32SPIN3270/MM32SPIN3270_512.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN3270G8P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00020000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00080000" Loader="Devices/MindMotion/MM32SPIN3270/MM32SPIN3270_512.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN3270G9P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00020000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00080000" Loader="Devices/MindMotion/MM32SPIN3270/MM32SPIN3270_512.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device> 
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN25NF" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN25/MM32SPIN25_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN25PF" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN25/MM32SPIN25_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN25PT" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN25/MM32SPIN25_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN25TW" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN25/MM32SPIN25_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN26NF" WorkRAMAddr="0x20000000" WorkRAMSize="0x00003000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32SPIN26/MM32SPIN26_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN26PF" WorkRAMAddr="0x20000000" WorkRAMSize="0x00003000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32SPIN26/MM32SPIN26_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN26PT" WorkRAMAddr="0x20000000" WorkRAMSize="0x00003000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32SPIN26/MM32SPIN26_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32W051NTB" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32W0/MM32W05xB_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32W051PFB" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32W0/MM32W05xB_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32W062NTB" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32W0/MM32W06xB_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32W062PFB" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32W0/MM32W06xB_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32W073NTB" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32W0/MM32W07xB_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32W073PFB" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32W0/MM32W07xB_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32W362PFB" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32W3/MM32W36xB_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32W362PSB" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32W3/MM32W36xB_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32W373PFB" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32W3/MM32W37xB_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32W373PSB" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32W3/MM32W37xB_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32A0144C1TM" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32A0140/MM32A0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32A0144C4QM" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32A0140/MM32A0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32A0144C4PM" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32A0140/MM32A0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32A0144C6PM" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32A0140/MM32A0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <!--              -->
+  <!-- MM32  Series -->
+  <!--              -->
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F003NW" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32F003/MM32F003_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F003TW" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32F003/MM32F003_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0131C4N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0130/MM32F013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0131C4P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0130/MM32F013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0131C6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0130/MM32F013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0131C7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0130/MM32F013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0132B4N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F0130/MM32F013xB_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0132B4P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F0130/MM32F013xB_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0132C4N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0130/MM32F013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0132C4P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0130/MM32F013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0132C6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0130/MM32F013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0132C7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0130/MM32F013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0133C4N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0130/MM32F013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0133C4P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0130/MM32F013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0133C6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0130/MM32F013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0133C7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0130/MM32F013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32W0133C4N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32W0130/MM32W013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32W0133C6Q" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32W0130/MM32W013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0271D6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0270/MM32F0270_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0271D7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0270/MM32F0270_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0271D8P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0270/MM32F0270_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0272D6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0270/MM32F0270_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0272D7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0270/MM32F0270_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0272D8P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0270/MM32F0270_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0273D6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0270/MM32F0270_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0273D7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0270/MM32F0270_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0273D8P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0270/MM32F0270_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031x4" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32F031/MM32F031x_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031C4T6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32F031/MM32F031x_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031F4P6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32F031/MM32F031x_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031F4U6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32F031/MM32F031x_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031K4T6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32F031/MM32F031x_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031K4U6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32F031/MM32F031x_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031F4U6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32F031/MM32F031x_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031x6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F031/MM32F031x_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031C6T6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F031/MM32F031x_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031F6P6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F031/MM32F031x_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031F6U6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F031/MM32F031x_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031K6T6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F031/MM32F031x_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031K6U6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F031/MM32F031x_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031G6U6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F031/MM32F031x_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031Y6Y6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F031/MM32F031x_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031x8" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F031/MM32F031x_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031C8T6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F031/MM32F031x_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031C8T6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F031/MM32F031x_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031K8T6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F031/MM32F031x_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031K8U6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F031/MM32F031x_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F103x8" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F103/MM32F103x8_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F103C8T6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F103/MM32F103x8_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F103K8T6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F103/MM32F103x8_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F103K8U6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F103/MM32F103x8_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F103R8T6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F103/MM32F103x8_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F103xB" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F103/MM32F103xB_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F103CBT6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F103/MM32F103xB_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F103KBT6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F103/MM32F103xB_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F103KBU6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F103/MM32F103xB_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F103RBT6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00005000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F103/MM32F103xB_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031xB" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F031/MM32F031x_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031CBT6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F031/MM32F031x_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F031KBT6" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F031/MM32F031x_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F103xC" WorkRAMAddr="0x20000000" WorkRAMSize="0x00010000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F103/MM32F103xC_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F103xE" WorkRAMAddr="0x20000000" WorkRAMSize="0x00020000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00080000" Loader="Devices/MindMotion/MM32F103/MM32F103xE_512.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L050xxq" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32L0/MM32L0xx_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L051xxq" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32L0/MM32L0xx_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L052xxs" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32L0/MM32L0xx_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L051TW" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32L0/MM32L0xx_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L051NT" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32L0/MM32L0xx_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L051PT" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32L0/MM32L0xx_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L051PF" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32L0/MM32L0xx_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L061xxs" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32L0/MM32L0xx_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L062xxs" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32L0/MM32L0xx_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L072xxn" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32L0/MM32L0xx_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L073xxn" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32L0/MM32L0xx_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L073NT" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32L0/MM32L0xx_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L073PF" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32L0/MM32L0xx_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L073PT" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32L0/MM32L0xx_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+   <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L073TW" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32L0/MM32L0xx_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0010A1N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32F0010/MM32F0010_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0010A1T" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32F0010/MM32F0010_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0010A1TV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32F0010/MM32F0010_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0010A1NV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32F0010/MM32F0010_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0010A6T" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32F0010/MM32F0010_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0020B1T" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F0020/MM32F0020_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0020B1N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F0020/MM32F0020_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0020B1TV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F0020/MM32F0020_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0020B1NV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F0020/MM32F0020_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0040B1N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F0040/MM32F0040_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0040B1T" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F0040/MM32F0040_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0121C1N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0120/MM32F0120_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32F0120/MM32F0120_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0121C4Q" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0120/MM32F0120_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32F0120/MM32F0120_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0121C4N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0120/MM32F0120_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32F0120/MM32F0120_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0121C4P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0120/MM32F0120_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32F0120/MM32F0120_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0121C6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0120/MM32F0120_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32F0120/MM32F0120_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0050C1TV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0050/MM32F0050_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32F0050/MM32F0050_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>    
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0050C1NV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0050/MM32F0050_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32F0050/MM32F0050_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0050CAC" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0050/MM32F0050_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32F0050/MM32F0050_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device> 
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0141B4P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0141C4P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0141C6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0141B4Q" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0141C4Q" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0141B6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0141B1T" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0141C1T" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0141B3N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0141C3N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0141C4N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0144C4P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0144C4Q" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0144C6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0144C1T" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0144C3N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0144C1TV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0144C1TM" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>    
+	<ChipInfo Vendor="MindMotion" Name="MM32F0144C4PM" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0144C4QM" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0144C6PM" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0144C6PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32F0140/MM32F0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0162D3NV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0160/MM32F0160_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0162D4QV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0160/MM32F0160_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0162D6PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0160/MM32F0160_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0162D7PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0160/MM32F0160_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0163D3NV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0160/MM32F0160_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0163D4QV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0160/MM32F0160_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0163D6PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0160/MM32F0160_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F0163D7PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F0160/MM32F0160_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0001A6TV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32G0001/MM32G0001_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0001A6T1V" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32G0001/MM32G0001_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0001A1TV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32G0001/MM32G0001_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0001A1NV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32G0001/MM32G0001_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0001A6TC" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32G0001/MM32G0001_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0001A1TC" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32G0001/MM32G0001_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0001A1NC" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00004000" Loader="Devices/MindMotion/MM32G0001/MM32G0001_16.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0020B1T" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32G0020/MM32G0020_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0020B1N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32G0020/MM32G0020_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0144C1TV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32G0140/MM32G0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0144C3NV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32G0140/MM32G0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0144C4QV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32G0140/MM32G0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0144C4PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32G0140/MM32G0140_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device> 
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0163D3NV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32G0160/MM32G0160_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0163D4QV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32G0160/MM32G0160_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0163D4PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32G0160/MM32G0160_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0163D6PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32G0160/MM32G0160_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+ <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F3273E6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00018000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F3270/MM32F327x_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F3273E7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00018000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F3270/MM32F327x_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F3273E8P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00018000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F3270/MM32F327x_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F3273E9P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00018000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F3270/MM32F327x_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F3273G6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00020000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00080000" Loader="Devices/MindMotion/MM32F3270/MM32F327x_512.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F3273G7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00020000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00080000" Loader="Devices/MindMotion/MM32F3270/MM32F327x_512.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F3273G8P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00020000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00080000" Loader="Devices/MindMotion/MM32F3270/MM32F327x_512.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+    <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F3273G9P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00020000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00080000" Loader="Devices/MindMotion/MM32F3270/MM32F327x_512.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+    <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F3273GAQ" WorkRAMAddr="0x20000000" WorkRAMSize="0x00020000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00080000" Loader="Devices/MindMotion/MM32F3270/MM32F327x_512.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F3277E7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00020000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F3270/MM32F327x_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F3277E8P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00020000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F3270/MM32F327x_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F3277E9P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00020000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F3270/MM32F327x_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F3277G7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00020000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00080000" Loader="Devices/MindMotion/MM32F3270/MM32F327x_512.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F3277G8P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00020000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00080000" Loader="Devices/MindMotion/MM32F3270/MM32F327x_512.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F3277G9P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00020000" Core="JLINK_CORE_CORTEX_M3" JLinkScriptFile="Devices/MindMotion/MM32xx_M3.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00080000" Loader="Devices/MindMotion/MM32F3270/MM32F327x_512.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L0020B1T" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0+.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32L0020/MM32L0020_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L0020B1N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00000800" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0+.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32L0020/MM32L0020_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L0131B6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32L0130/MM32L013xB_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L0131B7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32L0130/MM32L013xB_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L0131C6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32L0130/MM32L013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L0131C7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32L0130/MM32L013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L0136B6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32L0130/MM32L013xB_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L0136B7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32L0130/MM32L013xB_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L0136C6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32L0130/MM32L013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L0136C7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32L0130/MM32L013xC_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5233D4QV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00008000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F5230/MM32F5230_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5233D6PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00008000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F5230/MM32F5230_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5233D7PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00008000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F5230/MM32F5230_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device> 
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5332D4QV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00008000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F5330/MM32F5330_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5332D6PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00008000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F5330/MM32F5330_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5332D7PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00008000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F5330/MM32F5330_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5333D4QV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00008000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F5330/MM32F5330_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5333D6PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00008000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F5330/MM32F5330_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5333D7PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00008000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32F5330/MM32F5330_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device> 
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5375G6PV" WorkRAMAddr="0x20018000" WorkRAMSize="0x00020000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices\MindMotion\MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="MAIN FLASH" BaseAddr="0x08000000" MaxSize="0x00080000" Loader="Devices\MindMotion\MM32F5370\MM32F5370_512.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5375G7PV" WorkRAMAddr="0x20018000" WorkRAMSize="0x00020000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices\MindMotion\MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="MAIN FLASH" BaseAddr="0x08000000" MaxSize="0x00080000" Loader="Devices\MindMotion\MM32F5370\MM32F5370_512.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5375G8PV" WorkRAMAddr="0x20018000" WorkRAMSize="0x00020000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices\MindMotion\MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="MAIN FLASH" BaseAddr="0x08000000" MaxSize="0x00080000" Loader="Devices\MindMotion\MM32F5370\MM32F5370_512.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G5332D4QV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00008000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32G5330/MM32G5330_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G5332D6PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00008000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32G5330/MM32G5330_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G5332D7PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00008000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32G5330/MM32G5330_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G5333D4QV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00008000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32G5330/MM32G5330_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G5333D6PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00008000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32G5330/MM32G5330_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G5333D7PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00008000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32G5330/MM32G5330_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device> 
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5265E6PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x40000" Loader="Devices/MindMotion/MM32F5260/MM32F5260_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5265E7PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x40000" Loader="Devices/MindMotion/MM32F5260/MM32F5260_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5265E8PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x40000" Loader="Devices/MindMotion/MM32F5260/MM32F5260_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5277E7PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F5270/MM32F5270_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5277E8PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F5270/MM32F5270_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5277E9PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F5270/MM32F5270_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5287K7PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Flash bank 1" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F5280/MM32F5280_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="Flash bank 2" BaseAddr="0x90000000" MaxSize="0x00100000" Loader="Devices/MindMotion/MM32F5280/MM32F5280_1M.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5287K8PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Flash bank 1" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F5280/MM32F5280_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="Flash bank 2" BaseAddr="0x90000000" MaxSize="0x00100000" Loader="Devices/MindMotion/MM32F5280/MM32F5280_1M.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5287K9PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Flash bank 1" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F5280/MM32F5280_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="Flash bank 2" BaseAddr="0x90000000" MaxSize="0x00100000" Loader="Devices/MindMotion/MM32F5280/MM32F5280_1M.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5287L7PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Flash bank 1" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F5280/MM32F5280_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="Flash bank 2" BaseAddr="0x90000000" MaxSize="0x00200000" Loader="Devices/MindMotion/MM32F5280/MM32F5280_2M.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5287L8PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Flash bank 1" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F5280/MM32F5280_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="Flash bank 2" BaseAddr="0x90000000" MaxSize="0x00200000" Loader="Devices/MindMotion/MM32F5280/MM32F5280_2M.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32F5287L9PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Flash bank 1" BaseAddr="0x08000000" MaxSize="0x00040000" Loader="Devices/MindMotion/MM32F5280/MM32F5280_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="Flash bank 2" BaseAddr="0x90000000" MaxSize="0x00200000" Loader="Devices/MindMotion/MM32F5280/MM32F5280_2M.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32H5427L9PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x200000" Loader="Devices/MindMotion/MM32H5420/MM32H5420_2M.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32H5427L8PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x200000" Loader="Devices/MindMotion/MM32H5420/MM32H5420_2M.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32H5427L7PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x200000" Loader="Devices/MindMotion/MM32H5420/MM32H5420_2M.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+    <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32H5427G9PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x80000" Loader="Devices/MindMotion/MM32H5420/MM32H5420_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32H5427G8PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x80000" Loader="Devices/MindMotion/MM32H5420/MM32H5420_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32H5427G7PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x80000" Loader="Devices/MindMotion/MM32H5420/MM32H5420_256.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32H5487L9PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x200000" Loader="Devices/MindMotion/MM32H5480/MM32H5480_2M.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32H5487L8PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x200000" Loader="Devices/MindMotion/MM32H5480/MM32H5480_2M.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32H5487L7PV" WorkRAMAddr="0x30000000" WorkRAMSize="0x0001C000" Core="JLINK_CORE_STAR" JLinkScriptFile="Devices/MindMotion/MM32xx_STAR.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x200000" Loader="Devices/MindMotion/MM32H5480/MM32H5480_2M.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device> 
+  <!--                 -->
+  <!-- MM32SPIN Series -->
+  <!--                 -->  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN030C" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN030C/MM32SPIN030C_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32SPIN030C/MM32SPIN030C_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN030CN" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN030C/MM32SPIN030C_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32SPIN030C/MM32SPIN030C_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+    <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN080C" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN030C/MM32SPIN030C_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32SPIN030C/MM32SPIN030C_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN080CN" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN030C/MM32SPIN030C_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32SPIN030C/MM32SPIN030C_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN023C" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN060G" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN080G" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN080GN" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPINtool" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN05NT" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN05/MM32SPIN05_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN05NW" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN05/MM32SPIN05_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN05PF" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN05/MM32SPIN05_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN05PT" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN05/MM32SPIN05_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN05TW" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN05/MM32SPIN05_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN06NT" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32SPIN06/MM32SPIN06_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN06PF" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32SPIN06/MM32SPIN06_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN06PS" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32SPIN06/MM32SPIN06_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN27NF" WorkRAMAddr="0x20000000" WorkRAMSize="0x00003000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32SPIN27/MM32SPIN27_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN27PF" WorkRAMAddr="0x20000000" WorkRAMSize="0x00003000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32SPIN27/MM32SPIN27_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN27PS" WorkRAMAddr="0x20000000" WorkRAMSize="0x00003000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32SPIN27/MM32SPIN27_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN27PT" WorkRAMAddr="0x20000000" WorkRAMSize="0x00003000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32SPIN27/MM32SPIN27_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device> 
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0230B3TV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0230B3NV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0230B1NV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0230B1TV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00008000" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_32.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="IAP Flash" BaseAddr="0x1fe00000" MaxSize="0x00000C00" Loader="Devices/MindMotion/MM32SPIN0230/MM32SPIN0230_3.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0280D4PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32SPIN0280/MM32SPIN0280_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0280DAPV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32SPIN0280/MM32SPIN0280_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0280D6PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32SPIN0280/MM32SPIN0280_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0280D6QV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32SPIN0280/MM32SPIN0280_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0280D7PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32SPIN0280/MM32SPIN0280_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0280D4P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32SPIN0280/MM32SPIN0280_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0280DAP" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32SPIN0280/MM32SPIN0280_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0280D6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32SPIN0280/MM32SPIN0280_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0280D6Q" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32SPIN0280/MM32SPIN0280_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0280D7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32SPIN0280/MM32SPIN0280_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPINEBK" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00020000" Loader="Devices/MindMotion/MM32SPIN0280/MM32SPIN0280_128.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0005C1T" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32G0005/MM32G0005_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="Data Flash" BaseAddr="0x1ffe0000" MaxSize="0x00000400" Loader="Devices/MindMotion/MM32G0005/MM32G0005_1.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0005C1N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32G0005/MM32G0005_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="Data Flash" BaseAddr="0x1ffe0000" MaxSize="0x00000400" Loader="Devices/MindMotion/MM32G0005/MM32G0005_1.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device> 
+    <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0005C2N" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32G0005/MM32G0005_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="Data Flash" BaseAddr="0x1ffe0000" MaxSize="0x00000400" Loader="Devices/MindMotion/MM32G0005/MM32G0005_1.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device> 
+    <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0005C2TV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32G0005/MM32G0005_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="Data Flash" BaseAddr="0x1ffe0000" MaxSize="0x00000400" Loader="Devices/MindMotion/MM32G0005/MM32G0005_1.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device> 
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32G0005C2SV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00001000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32G0005/MM32G0005_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="Data Flash" BaseAddr="0x1ffe0000" MaxSize="0x00000400" Loader="Devices/MindMotion/MM32G0005/MM32G0005_1.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>   
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L0166C6P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32L0160/MM32L0160_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="Data Flash" BaseAddr="0x1fe00000" MaxSize="0x00001400" Loader="Devices/MindMotion/MM32L0160/MM32L0160_5.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32L0166C7P" WorkRAMAddr="0x20000000" WorkRAMSize="0x00004000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x00010000" Loader="Devices/MindMotion/MM32L0160/MM32L0160_64.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+    <FlashBankInfo Name="Data Flash" BaseAddr="0x1fe00000" MaxSize="0x00001400" Loader="Devices/MindMotion/MM32L0160/MM32L0160_5.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0260D4PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x0001E000" Loader="Devices/MindMotion/MM32SPIN0260/MM32SPIN0260_120.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0260DAPV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x0001E000" Loader="Devices/MindMotion/MM32SPIN0260/MM32SPIN0260_120.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+  <Device>
+    <ChipInfo Vendor="MindMotion" Name="MM32SPIN0260D6PV" WorkRAMAddr="0x20000000" WorkRAMSize="0x00002000" Core="JLINK_CORE_CORTEX_M0" JLinkScriptFile="Devices/MindMotion/MM32xx_M0.JLinkScript" />
+    <FlashBankInfo Name="Main Flash" BaseAddr="0x08000000" MaxSize="0x0001E000" Loader="Devices/MindMotion/MM32SPIN0260/MM32SPIN0260_120.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" AlwaysPresent="1" />
+  </Device>  
+
+</DataBase>

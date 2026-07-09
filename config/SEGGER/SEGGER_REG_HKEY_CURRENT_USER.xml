@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<Registry>
+  <Software>
+    <SEGGER LogFileJLink="" LogFileJLink_SEGGERRegType="SYS_REG_TYPE_SZ">
+      <J-Link StartMinimized="0x00000001" StartMinimized_SEGGERRegType="SYS_REG_TYPE_DWORD" StayOnTop="0x00000001" StayOnTop_SEGGERRegType="SYS_REG_TYPE_DWORD" LogIsHalted="0x00000001" LogIsHalted_SEGGERRegType="SYS_REG_TYPE_DWORD" LogInternal="0x00000001" LogInternal_SEGGERRegType="SYS_REG_TYPE_DWORD" OverrideConfigFile="0x00000000" OverrideConfigFile_SEGGERRegType="SYS_REG_TYPE_DWORD" OverrideLogFile="0x00000000" OverrideLogFile_SEGGERRegType="SYS_REG_TYPE_DWORD" ConfigFile="" ConfigFile_SEGGERRegType="SYS_REG_TYPE_SZ" LogFile="" LogFile_SEGGERRegType="SYS_REG_TYPE_SZ" NotifyOnSecurityUpdate="0x00000000" NotifyOnSecurityUpdate_SEGGERRegType="SYS_REG_TYPE_DWORD" UpdateNotificationMode="0x00000000" UpdateNotificationMode_SEGGERRegType="SYS_REG_TYPE_DWORD">
+        <DontShowAgain DontShowAgainUnlockGD32="0x00000001" DontShowAgainUnlockGD32_SEGGERRegType="SYS_REG_TYPE_DWORD"/>
+      </J-Link>
+      <J-Scope>
+        <RecentFileList1/>
+      </J-Scope>
+      <License Ins_OZ="UCGGBCJEACAAAAH" Ins_OZ_SEGGERRegType="SYS_REG_TYPE_SZ"/>
+      <LicSrv>
+        <OZ IsEnabled="0x00000001" IsEnabled_SEGGERRegType="SYS_REG_TYPE_DWORD" OverrideUser="0x00000000" OverrideUser_SEGGERRegType="SYS_REG_TYPE_DWORD" UseFixedServer="0x00000000" UseFixedServer_SEGGERRegType="SYS_REG_TYPE_DWORD"/>
+      </LicSrv>
+      <J-Flash>
+        <RecentFileList0 File1="/home/vs-qr/Desktop/motor.hex" File1_SEGGERRegType="SYS_REG_TYPE_EXPAND_SZ" File2="/home/vs-qr/Downloads/Bootloader20260512.hex" File2_SEGGERRegType="SYS_REG_TYPE_EXPAND_SZ" File3="/home/vs-qr/Downloads/更新速度停机上报0.4.8.hex" File3_SEGGERRegType="SYS_REG_TYPE_EXPAND_SZ" File4="/home/vs-qr/Downloads/修改控制方式转速-电压-电流-0.4.6.hex" File4_SEGGERRegType="SYS_REG_TYPE_EXPAND_SZ"/>
+        <RecentFileList1/>
+      </J-Flash>
+    </SEGGER>
+  </Software>
+</Registry>

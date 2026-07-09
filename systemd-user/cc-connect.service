@@ -1,0 +1,18 @@
+[Unit]
+Description=cc-connect - AI Agent Chat Bridge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/home/vs-qr/.npm-global/lib/node_modules/cc-connect/bin/cc-connect
+WorkingDirectory=/home/vs-qr/.cc-connect
+Restart=on-failure
+RestartSec=10
+Environment="CC_LOG_FILE=/home/vs-qr/.cc-connect/logs/cc-connect.log"
+Environment="CC_LOG_MAX_SIZE=10485760"
+Environment="PATH=/home/vs-qr/.bun/bin:/home/vs-qr/.npm-global/bin:/home/vs-qr/.local/node22/bin:/home/vs-qr/.npm-global/bin:/home/vs-qr/.local/node22/bin:/home/vs-qr/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/vs-qr/.claude/plugins/cache/compound-engineering-plugin/compound-engineering/2.68.1/bin"
+Environment="ANTHROPIC_BETAS="
+
+[Install]
+WantedBy=default.target

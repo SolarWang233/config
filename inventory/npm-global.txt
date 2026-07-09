@@ -1,0 +1,15 @@
+/home/vs-qr/.npm-global/lib
+├── @larksuite/cli@1.0.56
+├── @openai/codex@0.140.0
+├── @playwright/mcp@0.0.74
+├── @yxai/code@2.0.1
+├── agent-flow-app@0.8.1
+├── cc-connect@1.3.2
+├── ccstatusline@2.2.8
+├── chrome-devtools-mcp@1.0.1
+├── lark-cli@0.1.0
+├── oh-my-codex@0.18.5
+├── openwhip@1.1.0
+├── pnpm@10.33.2
+└── zread_cli@0.2.9
+

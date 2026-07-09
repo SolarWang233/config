@@ -1,0 +1,56 @@
+# Secrets and credentials
+**/auth.json
+**/*secret*
+**/*secrets*
+**/*token*
+**/*credential*
+**/*cookie*
+**/*.key
+**/*.pem
+**/*.p12
+**/*.pfx
+.ssh/
+.gnupg/
+.lark-cli/
+.zsh_secrets
+.nxaihub_key
+.sudo_pass
+
+# Runtime state and caches
+**/.cache/
+**/cache/
+**/Cache/
+**/GPUCache/
+**/Code Cache/
+**/Crashpad/
+**/Session Storage/
+**/Local Storage/
+**/logs/
+**/log/
+**/tmp/
+**/.tmp/
+**/sessions/
+**/history.jsonl
+**/*history*
+**/*.log
+**/*.sqlite
+**/*.sqlite-*
+**/*.db
+**/*.db-*
+**/*.wal
+**/*.shm
+
+# Build outputs and binary/package artifacts
+**/node_modules/
+**/target/
+**/dist/
+**/build/
+**/*.AppImage
+**/*.tar
+**/*.tar.gz
+**/*.zip
+**/*.7z
+**/*.bin
+**/*.zwc
+**/*.pyc
+

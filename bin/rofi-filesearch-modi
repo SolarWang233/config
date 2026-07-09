@@ -1,0 +1,16 @@
+#!/bin/bash
+# rofi file search modi — search files with fd in real-time
+# Usage: rofi -modi "files:$HOME/bin/rofi-filesearch-modi" -show files
+
+if [ -n "$ROFI_RETV" ]; then
+    # rofi script mode: $ROFI_RETV=2 means user typed something
+    # stdin contains the filter text
+    read -r query
+    if [ -z "$query" ]; then
+        exit 0
+    fi
+    fd --hidden -t f -i "$query" "$HOME/solar" 2>/dev/null | head -50
+elif [ -n "$1" ]; then
+    # User selected an item, $1 is the selected line
+    xdg-open "$1" 2>/dev/null &
+fi

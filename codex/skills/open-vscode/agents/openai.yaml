@@ -1,0 +1,4 @@
+interface:
+  display_name: "Open VS Code"
+  short_description: "Open the current repo in VS Code"
+  default_prompt: "Use $open-vscode to open this project in VS Code."

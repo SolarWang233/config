@@ -1,0 +1,342 @@
+[apps/update-manager]
+check-new-release-ignore='noble'
+first-run=false
+launch-count=13
+launch-time=int64 1783551022
+
+[com/github/libpinyin/ibus-libpinyin/libpinyin]
+network-dictionary-end-timestamp=int64 1600522231
+network-dictionary-start-timestamp=int64 1600522231
+
+[com/ubuntu/update-notifier]
+release-check-time=uint32 1783305217
+
+[desktop/ibus/general]
+preload-engines=['libpinyin']
+version='1.5.26'
+
+[desktop/ibus/general/hotkey]
+trigger=['Control+space', 'Zenkaku_Hankaku', 'Alt+Kanji', 'Hangul', 'Alt+Release+Alt_R']
+
+[org/gnome/Totem]
+active-plugins=['autoload-subtitles', 'screensaver', 'rotation', 'mpris', 'movie-properties', 'recent', 'variable-rate', 'open-directory', 'apple-trailers', 'screenshot', 'vimeo', 'skipto', 'save-file']
+subtitle-encoding='UTF-8'
+
+[org/gnome/baobab/ui]
+window-size=(960, 600)
+window-state=87168
+
+[org/gnome/control-center]
+last-panel='display'
+
+[org/gnome/deja-dup]
+backend='google'
+prompt-check='2026-06-23T10:14:26.001690Z'
+
+[org/gnome/desktop/app-folders]
+folder-children=['Utilities', 'YaST']
+
+[org/gnome/desktop/app-folders/folders/Utilities]
+apps=['gnome-abrt.desktop', 'gnome-system-log.desktop', 'nm-connection-editor.desktop', 'org.gnome.baobab.desktop', 'org.gnome.Connections.desktop', 'org.gnome.DejaDup.desktop', 'org.gnome.Dictionary.desktop', 'org.gnome.DiskUtility.desktop', 'org.gnome.eog.desktop', 'org.gnome.Evince.desktop', 'org.gnome.FileRoller.desktop', 'org.gnome.fonts.desktop', 'org.gnome.seahorse.Application.desktop', 'org.gnome.tweaks.desktop', 'org.gnome.Usage.desktop', 'vinagre.desktop']
+categories=['X-GNOME-Utilities']
+name='X-GNOME-Utilities.directory'
+translate=true
+
+[org/gnome/desktop/app-folders/folders/YaST]
+categories=['X-SuSE-YaST']
+name='suse-yast.directory'
+translate=true
+
+[org/gnome/desktop/background]
+color-shading-type='solid'
+picture-options='zoom'
+picture-uri='file:///usr/share/backgrounds/ubuntu_by_arman1992.jpg'
+picture-uri-dark='file:///usr/share/backgrounds/ubuntu-default-greyscale-wallpaper.png'
+primary-color='#000000'
+secondary-color='#000000'
+
+[org/gnome/desktop/input-sources]
+current=uint32 1
+mru-sources=[('ibus', 'rime'), ('xkb', 'us')]
+per-window=false
+sources=[('xkb', 'us'), ('ibus', 'rime')]
+xkb-options=@as []
+
+[org/gnome/desktop/interface]
+color-scheme='prefer-light'
+gtk-theme='Yaru-blue'
+icon-theme='Yaru-blue'
+monospace-font-name='MesloLGS NF 13'
+toolkit-accessibility=true
+
+[org/gnome/desktop/notifications]
+application-children=['gnome-initial-setup', 'snap-store-ubuntu-software', 'firefox-firefox', 'snap-store-snap-store', 'bytedance-feishu', 'google-chrome', 'libreoffice-impress', 'org-gnome-nautilus', 'cc-switch', 'amule', 'rustdesk-link', 'org-gnome-gedit', 'snapd-desktop-integration-snapd-desktop-integration', 'update-manager', 'gnome-power-panel', 'thunderbird', 'gnome-network-panel', 'libreoffice-calc', 'gnome-printers-panel', 'org-gnome-totem', 'wps-office-prometheus', 'dsview', 'ulauncher', 'albert', 'orca-ide', 'org-gnome-dejadup', 'wps-office-et']
+
+[org/gnome/desktop/notifications/application/albert]
+application-id='albert.desktop'
+
+[org/gnome/desktop/notifications/application/amule]
+application-id='amule.desktop'
+
+[org/gnome/desktop/notifications/application/bytedance-feishu]
+application-id='bytedance-feishu.desktop'
+
+[org/gnome/desktop/notifications/application/cc-switch]
+application-id='CC Switch.desktop'
+
+[org/gnome/desktop/notifications/application/dsview]
+application-id='dsview.desktop'
+
+[org/gnome/desktop/notifications/application/firefox-firefox]
+application-id='firefox_firefox.desktop'
+
+[org/gnome/desktop/notifications/application/gnome-initial-setup]
+application-id='gnome-initial-setup.desktop'
+
+[org/gnome/desktop/notifications/application/gnome-network-panel]
+application-id='gnome-network-panel.desktop'
+
+[org/gnome/desktop/notifications/application/gnome-power-panel]
+application-id='gnome-power-panel.desktop'
+
+[org/gnome/desktop/notifications/application/gnome-printers-panel]
+application-id='gnome-printers-panel.desktop'
+
+[org/gnome/desktop/notifications/application/google-chrome]
+application-id='google-chrome.desktop'
+
+[org/gnome/desktop/notifications/application/libreoffice-calc]
+application-id='libreoffice-calc.desktop'
+
+[org/gnome/desktop/notifications/application/libreoffice-impress]
+application-id='libreoffice-impress.desktop'
+
+[org/gnome/desktop/notifications/application/orca-ide]
+application-id='orca-ide.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-dejadup]
+application-id='org.gnome.DejaDup.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-gedit]
+application-id='org.gnome.gedit.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-nautilus]
+application-id='org.gnome.Nautilus.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-totem]
+application-id='org.gnome.Totem.desktop'
+
+[org/gnome/desktop/notifications/application/rustdesk-link]
+application-id='rustdesk-link.desktop'
+
+[org/gnome/desktop/notifications/application/snap-store-snap-store]
+application-id='snap-store_snap-store.desktop'
+
+[org/gnome/desktop/notifications/application/snap-store-ubuntu-software]
+application-id='snap-store_ubuntu-software.desktop'
+
+[org/gnome/desktop/notifications/application/snapd-desktop-integration-snapd-desktop-integration]
+application-id='snapd-desktop-integration_snapd-desktop-integration.desktop'
+
+[org/gnome/desktop/notifications/application/thunderbird]
+application-id='thunderbird.desktop'
+
+[org/gnome/desktop/notifications/application/ulauncher]
+application-id='ulauncher.desktop'
+
+[org/gnome/desktop/notifications/application/update-manager]
+application-id='update-manager.desktop'
+
+[org/gnome/desktop/notifications/application/wps-office-et]
+application-id='wps-office-et.desktop'
+
+[org/gnome/desktop/notifications/application/wps-office-prometheus]
+application-id='wps-office-prometheus.desktop'
+
+[org/gnome/desktop/peripherals/keyboard]
+numlock-state=false
+
+[org/gnome/desktop/peripherals/mouse]
+speed=-0.73529411764705888
+
+[org/gnome/desktop/peripherals/touchpad]
+two-finger-scrolling-enabled=true
+
+[org/gnome/desktop/privacy]
+report-technical-problems=true
+
+[org/gnome/desktop/screensaver]
+color-shading-type='solid'
+picture-options='zoom'
+picture-uri='file:///usr/share/backgrounds/ubuntu_by_arman1992.jpg'
+primary-color='#000000'
+secondary-color='#000000'
+
+[org/gnome/desktop/search-providers]
+sort-order=['org.gnome.Contacts.desktop', 'org.gnome.Documents.desktop', 'org.gnome.Nautilus.desktop']
+
+[org/gnome/desktop/session]
+idle-delay=uint32 0
+
+[org/gnome/desktop/wm/preferences]
+button-layout='close,minimize,maximize:'
+theme='Adwaita'
+
+[org/gnome/eog/view]
+background-color='rgb(0,0,0)'
+use-background-color=true
+
+[org/gnome/evince/default]
+window-ratio=(1.0012095148501543, 0.52738481274275739)
+
+[org/gnome/evolution-data-server]
+migrated=true
+network-monitor-gio-name=''
+
+[org/gnome/file-roller/dialogs/extract]
+recreate-folders=true
+skip-newer=false
+
+[org/gnome/file-roller/listing]
+list-mode='as-folder'
+name-column-width=250
+show-path=false
+sort-method='name'
+sort-type='ascending'
+
+[org/gnome/file-roller/ui]
+sidebar-width=200
+window-height=742
+window-width=1399
+
+[org/gnome/gedit/plugins]
+active-plugins=['modelines', 'docinfo', 'openlinks', 'filebrowser', 'sort', 'spell']
+
+[org/gnome/gedit/plugins/filebrowser]
+root='file:///'
+tree-view=true
+virtual-root='file:///home/vs-qr/Downloads'
+
+[org/gnome/gedit/preferences/editor]
+scheme='Yaru'
+
+[org/gnome/gedit/preferences/ui]
+show-tabs-mode='auto'
+
+[org/gnome/gedit/state/window]
+bottom-panel-size=140
+side-panel-active-page='GeditWindowDocumentsPanel'
+side-panel-size=200
+size=(900, 700)
+state=87168
+
+[org/gnome/mutter]
+experimental-features=['x11-randr-fractional-scaling']
+
+[org/gnome/nautilus/preferences]
+default-folder-viewer='list-view'
+search-filter-time-type='last_modified'
+search-view='list-view'
+
+[org/gnome/nautilus/window-state]
+initial-size=(890, 550)
+maximized=true
+sidebar-width=161
+
+[org/gnome/rhythmbox]
+position=(54, 27)
+
+[org/gnome/rhythmbox/library/source]
+show-browser=true
+
+[org/gnome/rhythmbox/plugins]
+active-plugins=['notification', 'mpris', 'generic-player', 'audiocd', 'iradio', 'daap', 'android', 'audioscrobbler', 'mtpdevice', 'dbus-media-server', 'rb', 'alternative-toolbar', 'ipod', 'artsearch', 'power-manager']
+seen-plugins=['notification', 'daap', 'rblirc', 'pythonconsole', 'audioscrobbler', 'mtpdevice', 'dbus-media-server', 'grilo', 'fmradio', 'rb', 'alternative-toolbar', 'listenbrainz', 'soundcloud', 'magnatune', 'im-status', 'webremote', 'lyrics', 'ipod', 'replaygain', 'artsearch']
+
+[org/gnome/rhythmbox/plugins/alternative_toolbar]
+show-source-toolbar=false
+
+[org/gnome/rhythmbox/plugins/audioscrobbler/Last.fm]
+scrobbling-enabled=true
+
+[org/gnome/rhythmbox/plugins/audioscrobbler/Libre.fm]
+scrobbling-enabled=true
+
+[org/gnome/rhythmbox/plugins/iradio]
+initial-stations-loaded=true
+
+[org/gnome/rhythmbox/plugins/iradio/source]
+show-browser=true
+
+[org/gnome/rhythmbox/podcast/source]
+show-browser=true
+
+[org/gnome/rhythmbox/rhythmdb]
+locations=['file:///home/vs-qr/Music']
+
+[org/gnome/settings-daemon/plugins/color]
+night-light-enabled=false
+night-light-schedule-automatic=true
+night-light-temperature=uint32 4000
+
+[org/gnome/settings-daemon/plugins/media-keys]
+custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/']
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0]
+binding='<Control>space'
+command='/home/vs-qr/bin/filesearch'
+name='File Search'
+
+[org/gnome/settings-daemon/plugins/power]
+idle-dim=false
+sleep-inactive-ac-timeout=3600
+sleep-inactive-ac-type='nothing'
+
+[org/gnome/shell]
+favorite-apps=['firefox_firefox.desktop', 'org.gnome.Nautilus.desktop', 'google-chrome.desktop', 'code.desktop', 'bytedance-feishu.desktop', 'orca-ide.desktop']
+welcome-dialog-last-shown-version='42.9'
+
+[org/gnome/shell/extensions/dash-to-dock]
+dash-max-icon-size=24
+
+[org/gnome/software]
+check-timestamp=int64 1783562826
+update-notification-timestamp=int64 1783562828
+
+[org/gnome/system/location]
+enabled=false
+
+[org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9]
+background-color='rgb(0,0,0)'
+font='MesloLGS NF 13'
+foreground-color='rgb(229,229,229)'
+palette=['rgb(0,0,0)', 'rgb(255,85,85)', 'rgb(80,250,123)', 'rgb(241,250,140)', 'rgb(98,114,164)', 'rgb(255,121,198)', 'rgb(139,233,253)', 'rgb(248,248,242)', 'rgb(98,114,164)', 'rgb(255,110,110)', 'rgb(105,255,148)', 'rgb(255,255,165)', 'rgb(189,147,249)', 'rgb(255,146,223)', 'rgb(164,255,255)', 'rgb(255,255,255)']
+use-system-font=false
+use-theme-colors=false
+
+[org/gtk/gtk4/settings/file-chooser]
+date-format='regular'
+location-mode='path-bar'
+show-hidden=false
+show-size-column=true
+show-type-column=true
+sidebar-width=173
+sort-column='name'
+sort-directories-first=false
+sort-order='ascending'
+type-format='category'
+window-size=(856, 374)
+
+[org/gtk/settings/file-chooser]
+date-format='regular'
+location-mode='path-bar'
+show-hidden=false
+show-size-column=true
+show-type-column=true
+sidebar-width=161
+sort-column='name'
+sort-directories-first=true
+sort-order='ascending'
+type-format='category'
+window-position=(2265, 44)
+window-size=(1231, 946)

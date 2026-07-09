@@ -1,0 +1,214 @@
+#!/usr/bin/env bash
+
+set -u
+
+VM_NAME="win10-22h2-2025"
+VENDOR_HEX="067b"
+PRODUCT_HEX="2303"
+DEVICE_NODE="/dev/ttyUSB0"
+LOG_FILE="/tmp/pl2303-switcher.log"
+
+log() {
+  printf '[%s] %s\n' "$(date '+%F %T')" "$*" >>"$LOG_FILE"
+}
+
+die() {
+  log "ERROR: $1"
+  zenity --error --width=420 --title="PL2303 串口切换" --text="$1"
+  exit 1
+}
+
+need_cmd() {
+  command -v "$1" >/dev/null 2>&1 || die "缺少命令: $1"
+}
+
+vm_state() {
+  VBoxManage showvminfo "$VM_NAME" --machinereadable 2>/dev/null \
+    | awk -F= '/^VMState=/{gsub(/"/, "", $2); print $2; exit}'
+}
+
+attached_uuid_in_vm() {
+  VBoxManage showvminfo "$VM_NAME" 2>/dev/null | awk -v vendor="$VENDOR_HEX" -v product="$PRODUCT_HEX" '
+    function trim(s) {
+      sub(/^[[:space:]]+/, "", s)
+      sub(/[[:space:]]+$/, "", s)
+      return s
+    }
+    BEGIN { in_block=0; v=0; p=0; uuid="" }
+    /^Currently attached USB devices:/ { in_block=1; next }
+    /^Bandwidth groups:/ { in_block=0 }
+    !in_block { next }
+    /^UUID:/ { uuid=trim(substr($0, index($0, ":") + 1)); v=0; p=0; next }
+    tolower($0) ~ ("vendorid:.*0x" vendor) { v=1; next }
+    tolower($0) ~ ("productid:.*0x" product) { p=1; next }
+    /^$/ {
+      if (v && p) {
+        print uuid
+        exit
+      }
+      uuid=""
+      v=0
+      p=0
+    }
+  '
+}
+
+host_uuid() {
+  VBoxManage list usbhost 2>/dev/null | awk -v vendor="$VENDOR_HEX" -v product="$PRODUCT_HEX" '
+    BEGIN { uuid=""; v=0; p=0 }
+    /^UUID:/ { uuid=$2; v=0; p=0; next }
+    tolower($0) ~ ("vendorid:.*0x" vendor) { v=1; next }
+    tolower($0) ~ ("productid:.*0x" product) { p=1; next }
+    /^Current State:/ {
+      if (v && p) {
+        print uuid
+        exit
+      }
+      uuid=""
+      v=0
+      p=0
+    }
+  '
+}
+
+status_text() {
+  local state attached owner node
+  state="$(vm_state)"
+  attached="$(attached_uuid_in_vm)"
+
+  if [[ -n "$attached" ]]; then
+    owner="Windows 虚拟机 ($VM_NAME)"
+  elif [[ -e "$DEVICE_NODE" ]]; then
+    owner="Ubuntu 宿主机"
+  else
+    owner="未检测到设备"
+  fi
+
+  if [[ -e "$DEVICE_NODE" ]]; then
+    node="$DEVICE_NODE"
+  else
+    node="不存在"
+  fi
+
+  printf '当前归属：%s\n虚拟机状态：%s\n设备节点：%s' "$owner" "$state" "$node"
+}
+
+switch_to_ubuntu() {
+  local attached
+  attached="$(attached_uuid_in_vm)"
+  if [[ -z "$attached" ]]; then
+    zenity --info --width=420 --title="PL2303 串口切换" --text="设备已经在 Ubuntu 侧，或当前未被虚拟机占用。"
+    return
+  fi
+
+  if ! VBoxManage controlvm "$VM_NAME" usbdetach "$attached" 2>/tmp/pl2303-switch.err; then
+    log "usbdetach failed: $(cat /tmp/pl2303-switch.err)"
+    die "从虚拟机释放设备失败：$(cat /tmp/pl2303-switch.err)"
+  fi
+
+  for _ in $(seq 1 10); do
+    [[ -e "$DEVICE_NODE" ]] && break
+    sleep 1
+  done
+
+  zenity --info --width=420 --title="PL2303 串口切换" --text="已切到 Ubuntu。\n当前设备节点：$DEVICE_NODE"
+}
+
+switch_to_vm() {
+  local state attached host
+  state="$(vm_state)"
+  if [[ "$state" != "running" ]]; then
+    die "虚拟机 $VM_NAME 当前不是运行状态。\n请先启动虚拟机，再切到 Windows。"
+  fi
+
+  attached="$(attached_uuid_in_vm)"
+  if [[ -n "$attached" ]]; then
+    zenity --info --width=420 --title="PL2303 串口切换" --text="设备已经在 Windows 虚拟机里。"
+    return
+  fi
+
+  host="$(host_uuid)"
+  if [[ -z "$host" ]]; then
+    die "没有找到 PL2303 设备。\n请确认串口线已插好，且没有被别的程序占用。"
+  fi
+
+  if ! VBoxManage controlvm "$VM_NAME" usbattach "$host" 2>/tmp/pl2303-switch.err; then
+    log "usbattach failed: $(cat /tmp/pl2303-switch.err)"
+    die "切到 Windows 失败：$(cat /tmp/pl2303-switch.err)"
+  fi
+
+  zenity --info --width=420 --title="PL2303 串口切换" --text="已切到 Windows 虚拟机。"
+}
+
+start_vm() {
+  local state
+  state="$(vm_state)"
+  if [[ "$state" == "running" ]]; then
+    zenity --info --width=420 --title="PL2303 串口切换" --text="虚拟机已经在运行。"
+    return
+  fi
+
+  if ! VBoxManage startvm "$VM_NAME" --type gui >/tmp/pl2303-switch.err 2>&1; then
+    log "startvm failed: $(cat /tmp/pl2303-switch.err)"
+    die "启动虚拟机失败：$(cat /tmp/pl2303-switch.err)"
+  fi
+
+  zenity --info --width=420 --title="PL2303 串口切换" --text="虚拟机已启动。"
+}
+
+open_minicom() {
+  if [[ ! -e "$DEVICE_NODE" ]]; then
+    die "当前没有 $DEVICE_NODE。\n请先把串口切到 Ubuntu。"
+  fi
+
+  if ! nohup x-terminal-emulator -e bash -lc "minicom -D $DEVICE_NODE -b 115200 -o" >/tmp/pl2303-switch-minicom.log 2>&1 & then
+    die "打开 minicom 失败。日志：/tmp/pl2303-switch-minicom.log"
+  fi
+}
+
+main_loop() {
+  while true; do
+    local choice
+    choice="$(
+      zenity --list \
+        --title="PL2303 串口切换" \
+        --width=560 \
+        --height=360 \
+        --text="$(status_text)" \
+        --column="操作" \
+        "切到 Ubuntu" \
+        "切到 Windows 虚拟机" \
+        "启动 Windows 虚拟机" \
+        "打开 minicom" \
+        "刷新状态" \
+        "退出"
+    )" || exit 0
+
+    case "$choice" in
+      "切到 Ubuntu")
+        switch_to_ubuntu
+        ;;
+      "切到 Windows 虚拟机")
+        switch_to_vm
+        ;;
+      "启动 Windows 虚拟机")
+        start_vm
+        ;;
+      "打开 minicom")
+        open_minicom
+        ;;
+      "刷新状态")
+        ;;
+      "退出"|"")
+        exit 0
+        ;;
+    esac
+  done
+}
+
+need_cmd VBoxManage
+need_cmd zenity
+need_cmd x-terminal-emulator
+need_cmd minicom
+
+main_loop

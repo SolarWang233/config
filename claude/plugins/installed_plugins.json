@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "plugins": {
+    "compound-engineering@compound-engineering-plugin": [
+      {
+        "scope": "user",
+        "installPath": "/home/vs-qr/.claude/plugins/cache/compound-engineering-plugin/compound-engineering/2.68.1",
+        "version": "2.68.1",
+        "installedAt": "2026-05-08T12:46:11.649Z",
+        "lastUpdated": "2026-05-08T12:46:11.649Z",
+        "gitCommitSha": "9497a00d90bdedf6d1741aa4cf1287fb139ed990"
+      }
+    ],
+    "codex@openai-codex": [
+      {
+        "scope": "user",
+        "installPath": "/home/vs-qr/.claude/plugins/cache/openai-codex/codex/1.0.4",
+        "version": "1.0.4",
+        "installedAt": "2026-05-13T07:32:45.530Z",
+        "lastUpdated": "2026-05-13T07:32:45.530Z",
+        "gitCommitSha": "807e03ac9d5aa23bc395fdec8c3767500a86b3cf"
+      }
+    ],
+    "understand-anything@understand-anything": [
+      {
+        "scope": "user",
+        "installPath": "/home/vs-qr/.claude/plugins/cache/understand-anything/understand-anything/2.7.5",
+        "version": "2.7.5",
+        "installedAt": "2026-05-28T02:00:04.630Z",
+        "lastUpdated": "2026-05-28T02:00:04.630Z",
+        "gitCommitSha": "26edf61856fa476e466bda1814819a266a293c47"
+      }
+    ]
+  }
+}

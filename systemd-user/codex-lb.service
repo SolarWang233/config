@@ -1,0 +1,17 @@
+[Unit]
+Description=codex-lb API server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/vs-qr
+ExecStart=/home/vs-qr/.local/bin/codex-lb --host 127.0.0.1 --port 2455
+Restart=always
+RestartSec=5
+Environment=HOME=/home/vs-qr
+Environment=PATH=/home/vs-qr/.local/bin:/usr/local/bin:/usr/bin:/bin
+EnvironmentFile=-/home/vs-qr/.config/codex-lb/codex-lb.env
+
+[Install]
+WantedBy=default.target

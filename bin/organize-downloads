@@ -1,0 +1,155 @@
+#!/bin/bash
+# organize-downloads.sh — 把 ~/Downloads 里的文件按类型归类到对应目录
+# 用法: organize-downloads        # 执行移动
+#       organize-downloads --dry  # 只看不动
+
+set -uo pipefail
+
+DOWNLOADS="$HOME/Downloads"
+DRY=false
+[[ "${1:-}" == "--dry" || "${1:-}" == "-n" ]] && DRY=true
+
+# --- 目标目录 ---
+declare -A TARGETS=(
+    [installers]="$HOME/software/installers"
+    [isos]="$HOME/software/isos"
+    [firmware]="$HOME/firmware"
+    [pdf]="$HOME/solar/wiki/raw/pcr02"
+    [office]="$HOME/solar/wiki/raw/pcr02"
+    [markdown]="$HOME/solar/wiki/raw"
+    [images]="$HOME/images"
+    [archives]="$HOME/archives"
+    [dev]="$HOME/dev-resources"
+    [audio]="$HOME/media/audio"
+    [logs]="$HOME/tmp/logs"
+)
+
+# 创建所有目标目录
+for d in "${TARGETS[@]}"; do mkdir -p "$d"; done
+
+# 统计
+moved=0; deleted=0; skipped=0; kept=0
+
+move_file() {
+    local src="$1" dst_dir="$2"
+    local fname; fname=$(basename "$src")
+
+    if $DRY; then
+        echo "  [DRY] $fname  →  $dst_dir/"
+        ((moved++))
+        return
+    fi
+
+    if [[ -e "$dst_dir/$fname" ]]; then
+        echo "  SKIP: $fname (目标已存在同名文件)"
+        ((skipped++))
+        return
+    fi
+
+    mv "$src" "$dst_dir/"
+    echo "  MOVE: $fname  →  $dst_dir/"
+    ((moved++))
+}
+
+delete_file() {
+    local src="$1" reason="${2:-}"
+    if $DRY; then
+        echo "  [DRY] DEL: $(basename "$src")${reason:+  ($reason)}"
+        ((deleted++))
+        return
+    fi
+    echo "  DEL:  $(basename "$src")${reason:+  ($reason)}"
+    rm -f "$src"
+    ((deleted++))
+}
+
+$DRY && echo "=== DRY RUN (不会实际移动文件) ==="
+echo "=== 整理 $DOWNLOADS === "
+echo ""
+
+shopt -s dotglob   # 让 * 也匹配隐藏文件（.codex, .~lock.* 等）
+
+for file in "$DOWNLOADS"/*; do
+    [[ -e "$file" ]] || continue
+    [[ -f "$file" ]] || continue   # 跳过目录
+    [[ "$(basename "$file")" == "." || "$(basename "$file")" == ".." ]] && continue
+
+    fname=$(basename "$file")
+
+    case "$fname" in
+        # ── 垃圾：直接删 ──
+        .~lock.*|.~*)
+            delete_file "$file" "临时文件";;
+        .codex)
+            delete_file "$file" "空文件 (0 bytes)";;
+        *体检报告*)
+            delete_file "$file" "体检报告，用户要求删除";;
+
+        # ── 安装包 ──
+        *.deb|*.AppImage)
+            move_file "$file" "${TARGETS[installers]}";;
+        *deb_bundle.sh|*deb_bundle.sh.zip)
+            move_file "$file" "${TARGETS[installers]}";;
+
+        # ── ISO 镜像 ──
+        *.iso)
+            move_file "$file" "${TARGETS[isos]}";;
+
+        # ── 固件 / 二进制 ──
+        *.bin|*.elf|Sigmastar*|UBOOT|IPL|IPL_CUST)
+            move_file "$file" "${TARGETS[firmware]}";;
+        *.a|*.so|*.so.*)
+            move_file "$file" "${TARGETS[firmware]}";;
+        *.jet|*.FLM)
+            move_file "$file" "${TARGETS[firmware]}";;
+
+        # ── PDF ──
+        *.pdf)
+            move_file "$file" "${TARGETS[pdf]}";;
+
+        # ── Office 文档 ──
+        *.doc|*.docx|*.xlsx|*.xls|*.ppt|*.pptx)
+            move_file "$file" "${TARGETS[office]}";;
+
+        # ── Markdown ──
+        *.md)
+            move_file "$file" "${TARGETS[markdown]}";;
+
+        # ── 图片 ──
+        *.jpg|*.jpeg|*.png|*.avif|*.gif|*.webp|*.bmp|*.svg)
+            move_file "$file" "${TARGETS[images]}";;
+
+        # ── 压缩包 ──
+        *.tgz|*.tar.gz|*.tar|*.zip|*.7z|*.rar|*.tar.xz|*.tar.bz2)
+            # sensor.tgz 比较大，但归 archive
+            move_file "$file" "${TARGETS[archives]}";;
+
+        # ── 开发资源 ──
+        *.proto|*.chm|*.pack|*.sh|*.py|*.FLM)
+            move_file "$file" "${TARGETS[dev]}";;
+
+        # ── 日志 / 文本 ──
+        *.log|*.txt)
+            move_file "$file" "${TARGETS[logs]}";;
+
+        # ── 音频 ──
+        *.mp3|*.wav|*.ogg|*.flac|*.m4a)
+            move_file "$file" "${TARGETS[audio]}";;
+
+        # ── 不认识的文件 → 留在 Downloads ──
+        *)
+            echo "  KEEP: $fname (未知类型，保留)"
+            ((kept++));;
+    esac
+done
+
+# 汇总
+echo ""
+echo "=== 汇总 ==="
+echo "移动:   $moved"
+echo "删除:   $deleted"
+echo "跳过:   $skipped"
+echo "保留:   $kept"
+$DRY && echo ""
+$DRY && echo "以上为模拟结果。确认无误后运行: organize-downloads"
+true

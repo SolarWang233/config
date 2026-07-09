@@ -1,0 +1,11 @@
+#!/bin/bash
+# rofi-filesearch — search files with fd and open via rofi
+BASE_DIR="${HOME}/solar"
+QUERY=$(rofi -dmenu -p "Search files" -i -no-custom)
+[ -z "$QUERY" ] && exit 0
+
+# Use fd to search, feed results to rofi for selection
+RESULT=$(fd --hidden -t f -i "$QUERY" "$BASE_DIR" 2>/dev/null | rofi -dmenu -i -p "Select file")
+[ -z "$RESULT" ] && exit 0
+
+xdg-open "$RESULT"

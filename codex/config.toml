@@ -1,0 +1,152 @@
+# oh-my-codex top-level settings (must be before any [table])
+notify = ["node", "/home/vs-qr/.npm-global/lib/node_modules/oh-my-codex/dist/scripts/notify-hook.js"]
+model_reasoning_effort = "medium"
+developer_instructions = "You have oh-my-codex installed. AGENTS.md is the orchestration brain and main control surface. Follow AGENTS.md for skill/keyword routing, $name workflow invocation, and role-specialized subagents. Use outcome-first, concise progress updates: state the target result, constraints, validation evidence, and stop condition before adding process detail. Native subagents live in .codex/agents and may handle independent parallel subtasks within one Codex session or team pane. Skills load from .codex/skills, not native-agent TOMLs. Treat installed prompts as narrower execution surfaces under AGENTS.md authority."
+
+# oh-my-codex seeded behavioral defaults (uninstall removes unchanged defaults)
+model_context_window = 250000
+model_auto_compact_token_limit = 120000
+# End oh-my-codex seeded behavioral defaults
+
+model_provider = "new-api"
+model = "gpt-5.5"
+approvals_reviewer = "user"
+
+[model_providers.codex-lb]
+name = "OpenAI"
+base_url = "http://127.0.0.1:2455/backend-api/codex"
+wire_api = "responses"
+supports_websockets = true
+requires_openai_auth = true
+
+[projects."/home/vs-qr/solar"]
+trust_level = "trusted"
+
+[projects."/nfs_share"]
+trust_level = "trusted"
+
+[projects."/home/vs-qr/Desktop/pcr02_ssc305"]
+trust_level = "trusted"
+
+[projects."/home/vs-qr/solar/powervs"]
+trust_level = "trusted"
+
+[projects."/home/vs-qr/solar/AgentFlow"]
+trust_level = "trusted"
+
+[projects."/home/vs-qr/solar/agent-flow"]
+trust_level = "trusted"
+
+[projects."/tmp"]
+trust_level = "trusted"
+
+[projects."/home/vs-qr/Desktop/pcr02_ssc305/SourceCode/sdk/verify/xcrz_sigmastar_demo/modules/sensor"]
+trust_level = "trusted"
+
+[projects."/home/vs-qr/Desktop/pcr02_ssc305/SourceCode/sdk/verify/xcrz_sigmastar_demo/modules/ai"]
+trust_level = "trusted"
+
+[projects."/home/vs-qr/Desktop/pcr02_ssc305/SourceCode/sdk/verify/xcrz_sigmastar_demo"]
+trust_level = "trusted"
+
+[projects."/home/vs-qr/Desktop/pcr02_ssc305/SourceCode/sdk/verify/xcrz_sigmastar_demo/modules/task"]
+trust_level = "trusted"
+
+[projects."/home/vs-qr/Desktop/gd32f425rgt6"]
+trust_level = "trusted"
+
+[projects."/home/vs-qr/Desktop/hc32f072"]
+trust_level = "trusted"
+
+[projects."/home/vs-qr/Desktop/gd32l235"]
+trust_level = "trusted"
+
+[projects."/home/vs-qr/solar/orca"]
+trust_level = "trusted"
+
+[tui.model_availability_nux]
+"gpt-5.5" = 4
+
+[notice]
+fast_default_opt_out = true
+hide_rate_limit_model_nudge = true
+[features]
+multi_agent = true
+child_agents_md = true
+hooks = true
+codex_hooks = true
+goals = true
+
+[shell_environment_policy.set]
+USE_OMX_EXPLORE_CMD = "1"
+
+OMX_DEFAULT_FRONTIER_MODEL = "gpt-5.5"
+OMX_DEFAULT_STANDARD_MODEL = "gpt-5.5"
+OMX_DEFAULT_SPARK_MODEL = "gpt-5.4-mini"
+OMX_EXPLORE_SPARK_MODEL = "gpt-5.4-mini"
+[agents]
+max_threads = 6
+max_depth = 2
+
+[hooks.state]
+
+# ============================================================
+# oh-my-codex (OMX) Configuration
+# Managed by omx setup - manual edits preserved on next setup
+# ============================================================
+
+# OMX-owned Codex hook trust state
+# Trusts only setup-managed native hook wrappers.
+[hooks.state."/home/vs-qr/.codex/hooks.json:post_compact:0:0"]
+trusted_hash = "sha256:75933a03cd2f1ca635e586ae387acf527fca2a860decdb5d31929444722fd3e7"
+
+[hooks.state."/home/vs-qr/.codex/hooks.json:post_tool_use:0:0"]
+trusted_hash = "sha256:3725fb3422d45b4a28dbae632b415e57212d6a00018fdebd887ac2e528890265"
+
+[hooks.state."/home/vs-qr/.codex/hooks.json:pre_compact:0:0"]
+trusted_hash = "sha256:84eec519ab366c28692f1262fec6fadf40b95269560358dca3977f2b73c2c692"
+
+[hooks.state."/home/vs-qr/.codex/hooks.json:pre_tool_use:0:0"]
+trusted_hash = "sha256:e3153561b578a8563c27abad75bd7a2413f72e0363cf8e62fb9f11234aec2d8b"
+
+[hooks.state."/home/vs-qr/.codex/hooks.json:session_start:0:0"]
+trusted_hash = "sha256:eb891330c6cb1493b02676f9adf330fc92acf13e067cf967d1e855b4c909e27c"
+
+[hooks.state."/home/vs-qr/.codex/hooks.json:stop:0:0"]
+trusted_hash = "sha256:08bfc47649cc8082536eda6462ee06875f7baec92f0f8930524596e9cca27336"
+
+[hooks.state."/home/vs-qr/.codex/hooks.json:user_prompt_submit:0:0"]
+trusted_hash = "sha256:75107fdf2d3557ddaf045b8888d3951a0beec0dbd48e1e62d8805a29d159d758"
+
+[hooks.state."/home/vs-qr/.codex/hooks.json:post_tool_use:1:0"]
+trusted_hash = "sha256:e930afef209775b4dc41ad22674a2bb2405a32451a3518a7a3974ee6d2480f2f"
+
+[hooks.state."/home/vs-qr/.codex/hooks.json:session_start:1:0"]
+trusted_hash = "sha256:6df56a5aedf485d2753783eb632467994736f7e12c78ef174c0c7684bb2d01d3"
+
+[hooks.state."/home/vs-qr/.codex/hooks.json:user_prompt_submit:1:0"]
+trusted_hash = "sha256:268296ddc92df831c7b4a5f0ef1bb831062fa81aca4e8e553679e805c75d0cb1"
+
+[hooks.state."/home/vs-qr/.codex/hooks.json:stop:1:0"]
+trusted_hash = "sha256:6d23e47517ac57d1ea860fab17b13b1791c1aeb1529cecb2b91200e30e1b1049"
+# End OMX-owned Codex hook trust state
+
+# OMX TUI StatusLine (Codex CLI v0.101.0+)
+[tui]
+# omx:managed-status-line
+status_line = ["model-with-reasoning", "git-branch", "context-remaining", "total-input-tokens", "total-output-tokens", "five-hour-limit", "weekly-limit"]
+
+# ============================================================
+# End oh-my-codex
+
+[model_providers.new-api]
+name = "New API"
+base_url = "http://192.168.2.109:3000/v1"
+wire_api = "responses"
+env_key = "OPENAI_API_KEY"
+
+[projects."/home/vs-qr/orca/workspaces/pcr02_ssc305/ir"]
+trust_level = "trusted"
+
+[projects."/home/vs-qr"]
+trust_level = "trusted"

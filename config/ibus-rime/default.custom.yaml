@@ -1,0 +1,16 @@
+patch:
+  schema_list:
+    - schema: rime_ice
+
+  recognizer:
+    patterns:
+      reverse_lookup: ""   # 禁用反引号反查
+
+  ascii_composer:
+    good_old_caps_lock: true
+    switch_key:
+      Shift_L: commit_code     # 按左 Shift 直接上屏已输入的字母并切英文
+      Shift_R: commit_text    # 按右 Shift 直接上屏当前输入并切英文
+      Control_L: noop
+      Control_R: noop
+      Caps_Lock: clear

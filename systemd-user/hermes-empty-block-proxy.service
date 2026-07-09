@@ -1,0 +1,13 @@
+[Unit]
+Description=Hermes empty-block sanitizing proxy
+After=network.target
+
+[Service]
+Type=simple
+EnvironmentFile=%h/.config/hermes-empty-block-proxy.env
+ExecStart=/usr/bin/python3 /home/vs-qr/solar/hermes_empty_block_proxy.py
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target

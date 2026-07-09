@@ -1,0 +1,27 @@
+[Unit]
+Description=Hermes Agent Gateway - Messaging Platform Integration
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+ExecStart=/home/vs-qr/solar/hermes-agent/venv/bin/python -m hermes_cli.main gateway run --replace
+WorkingDirectory=/home/vs-qr/solar/hermes-agent
+Environment="PATH=/home/vs-qr/solar/hermes-agent/venv/bin:/home/vs-qr/solar/hermes-agent/node_modules/.bin:/home/vs-qr/.local/node24/bin:/home/vs-qr/.local/bin:/home/vs-qr/.cargo/bin:/home/vs-qr/.npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+Environment="VIRTUAL_ENV=/home/vs-qr/solar/hermes-agent/venv"
+Environment="HERMES_HOME=/home/vs-qr/.hermes"
+Restart=always
+RestartSec=5
+RestartMaxDelaySec=300
+RestartSteps=5
+RestartForceExitStatus=75
+KillMode=mixed
+KillSignal=SIGTERM
+ExecReload=/bin/kill -USR1 $MAINPID
+TimeoutStopSec=90
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target
